@@ -44,5 +44,7 @@ Pool links under `referrals[]` with your contributor handle:
 ]
 ```
 
+If a provider requires a manual referral code, add `"code": "YOURCODE"` to the same referral object. Use the official signup page as `url` when there is no referral URL. Money4Band shows the code beside the link. Preserve known codes and historical referral links when archiving entries.
+
 Weighted rotation is driven by shared `scripts/compute_weights.py`
 logic across all three M4B repos.
