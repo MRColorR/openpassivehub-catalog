@@ -6,9 +6,13 @@
 
 [**🚀 Explore the catalog**](#getting-started) · [📚 Documentation](#documentation) · [🫶 Support](#support)
 
-**Leave a star ⭐ if you like this project 🙂 Thank you!**
+<p align="center">
+  <strong>Leave a star ⭐ if you like this project 🙂 Thank you!</strong>
+</p>
 
-## Overview
+<a name="overview"></a>
+
+## 🔍 Overview
 
 Independent public catalog of earning apps, tools, links, addons, and
 related resources. Broader in scope than the M4B-specific repos: lists
@@ -26,11 +30,15 @@ GitHub Pages site with weighted referral-link rotation.
 | [`MRColorR/money4band-community-catalog`](https://github.com/MRColorR/money4band-community-catalog) | Community apps + addons (M4B-runnable, opt-in) |
 | **`MRColorR/openpassivehub-catalog`** (this repo) | Full ecosystem index (apps, tools, VPNs, captcha-solvers, etc.) |
 
-## Getting started
+<a name="getting-started"></a>
+
+## 🚥 Getting started
 
 Review the repository files and the project-specific documentation below before configuring the project for your environment.
 
-## Documentation
+<a name="documentation"></a>
+
+## 📚 Documentation
 
 <a name="layout"></a>
 
@@ -84,13 +92,17 @@ Although this repo is informational, M4B can consume any entry whose
 }
 ```
 
-## Contributing
+<a name="contributing"></a>
+
+## 🤝 Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 Please include enough context to reproduce a problem or review a change.
 
-## Support
+<a name="support"></a>
+
+## 🫶 Support
 
 **🫶 Support the project**
 
@@ -100,6 +112,8 @@ Your contributions are vital in helping to sustain the development of open-sourc
 
 Thank you for helping me keep building and sharing! 🙏 See the [supporter directory](https://github.com/MRColorR/MRColorR/blob/main/SUPPORTERS.md).
 
-## License
+<a name="license"></a>
+
+## 📄 License
 
 GPL-3.0
